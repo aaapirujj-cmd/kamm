@@ -2,45 +2,118 @@
 <html lang="th">
 
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>รักแฟนที่สุด</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+  
+  <style>
+    /* ตั้งค่าพื้นหลังและฟอนต์ทั้งหน้าเว็บ */
+    body {
+      font-family: 'Kanit', sans-serif;
+      background-color: #ffe6ea; /* สีพื้นหลังชมพูอ่อน */
+      color: #5c3a41; /* สีตัวหนังสือโทนน้ำตาล/ชมพูเข้ม ให้อ่านง่าย */
+      margin: 0;
+      padding: 30px 15px; /* เว้นระยะขอบซ้ายขวาบนมือถือ */
+      display: flex;
+      justify-content: center;
+    }
+
+    /* กล่องการ์ดสีขาวตรงกลาง */
+    .card {
+      background-color: #ffffff;
+      max-width: 500px; /* ความกว้างสูงสุดของการ์ด */
+      width: 100%;
+      padding: 40px 30px;
+      border-radius: 20px; /* ทำให้มุมการ์ดโค้งมน */
+      box-shadow: 0 10px 30px rgba(255, 107, 129, 0.2); /* เพิ่มเงาสีชมพูบางๆ ให้ดูมีมิติ */
+      text-align: center; /* จัดข้อความให้อยู่กึ่งกลาง */
+    }
+
+    /* ตกแต่งส่วนหัว (Nav bar) */
+    header {
+      font-size: 36px;
+      font-weight: 600;
+      color: #ff6b81; /* สีตัวหนังสือสีชมพูเข้ม */
+      margin-bottom: 20px;
+    }
+
+    /* ตกแต่งข้อความทั่วไป */
+    p, section {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    /* ตกแต่งเส้นคั่นให้น่ารักขึ้น */
+    hr {
+      border: 0;
+      height: 2px;
+      background-color: #ffccd5;
+      width: 60%;
+      margin: 25px auto;
+      border-radius: 2px;
+    }
+
+    /* ตกแต่งรูปภาพ */
+    img {
+      width: 70%; /* ปรับขนาดรูปให้พอดี */
+      max-width: 250px; 
+      border-radius: 15px; /* มุมรูปโค้งมน */
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* มีเงาที่รูปนิดๆ */
+      margin: 10px 0;
+      transition: transform 0.3s; /* เตรียมทำเอฟเฟกต์ตอนชี้เมาส์ */
+    }
+
+    /* เอฟเฟกต์ตอนเอาเมาส์ไปชี้ที่รูป (ขยายใหญ่นิดนึง) */
+    img:hover {
+      transform: scale(1.05);
+    }
+
+    /* ตกแต่งส่วนท้าย (Footer) */
+    footer {
+      font-size: 22px;
+      font-weight: 600;
+      color: #ff4757;
+      margin-top: 20px;
+    }
+  </style>
 </head>
 
 <body>
-  <!-- Nav bar -->
-  <header style="font-size: 50px;">
-   <nav>รักแก้มที่สุดทุกวัน</nav>
-  </header>
+  <div class="card">
+    
+    <header>
+      รักแก้มที่สุดทุกวัน 💖
+    </header>
 
-  <!-- main -->
-<main>
-    <!-- hero section-->
-    <section id="home">
-     ขอบคุณแก้มที่น่ารักแบบนี้คับ <:
-    </section>
+    <main>
+      <section id="home">
+        ขอบคุณแก้มที่น่ารักแบบนี้คับ <:
+      </section>
+
+      <hr />
+
+      <article>
+        <section id="aboutus">
+          วันที่ครบ 1.8 M อยู่ด้วยกันไปนานนานเลย 🥰
+        </section>
+
+        <hr />
+
+        <section id="portfolio">
+          <img src="S__19283970.jpg" alt="รูปนี้น่ารักมากเลย">
+        </section>
+      </article>
+    </main>
 
     <hr />
 
-    <!-- about us -->
-  <article>
-    <section id="aboutus">
-    วันที่ครบ 1.8 M อยู่ด้วยกันไปนานนานเลย 
-    </section>
-
-    <hr />
-
-    <!-- portfolio -->
-    <section id="portfolio">
-   <img src="S__19283970.jpg" alt="รูปนี้น่ารักมากเลย"style="width: 20%;">
-    </section>
-  </article>
-</main>
-
-  <hr />
-
-  <!-- contact -->
-  <footer id="contact">
-    รักคับคนดีที่น่ารักของเค้า
-  </footer>
-
+    <footer id="contact">
+      รักคับคนดีที่น่ารักของเค้า 💕
+    </footer>
+    
+  </div>
 </body>
 </html>
